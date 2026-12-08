@@ -134,11 +134,12 @@
   <section class="section" id="news">
     <h2 class="section-title">News</h2>
     <ul class="news" id="news-list">
+      <li><time>Dec 2026</time><p>Attended <strong>SIGGRAPH Asia 2026</strong> in Kuala Lumpur and presented <strong>BIFE</strong>.</p></li>
       <li><time>Oct 2026</time><p>Awarded the <strong>National Scholarship</strong> (top 0.2%) for the third consecutive year.</p></li>
       <li><time>Oct 2026</time><p><strong>HimmBO</strong>, my first-author work on interactive LoRA merging, is on <a href="https://arxiv.org/abs/2610.30875" target="_blank" rel="noopener">arXiv</a>.</p></li>
       <li><time>Sep 2026</time><p><strong>WorldAttention</strong> is on <a href="https://arxiv.org/abs/2609.34606" target="_blank" rel="noopener">arXiv</a>. It received <strong>Accept / Accept / Accept</strong> (5/5/5) reviews at NeurIPS 2026.</p></li>
       <li><time>Aug 2026</time><p><strong>BIFE</strong> is accepted to <strong>SIGGRAPH Asia 2026</strong> Technical Communications.</p></li>
-      <li><time>Jun 2026</time><p>Joined <strong>PixAI</strong> as a research intern, working with <a href="https://chenxil21.github.io/" target="_blank" rel="noopener">Prof. Chenxi Liu</a> on interactive image generation.</p></li>
+      <li class="more"><time>Jun 2026</time><p>Joined <strong>PixAI</strong> as a research intern, working with <a href="https://chenxil21.github.io/" target="_blank" rel="noopener">Prof. Chenxi Liu</a> on interactive image generation.</p></li>
       <li class="more"><time>Nov 2025</time><p>Our team won <strong>1st place globally</strong> at the SC25 IndySCC Student Cluster Competition.</p></li>
       <li class="more"><time>Oct 2025</time><p>Awarded the <strong>National Scholarship</strong> (top 0.2%) for the second consecutive year.</p></li>
       <li class="more"><time>Oct 2025</time><p>Joined the <strong>ZIP Lab</strong> at Zhejiang University, advised by <a href="https://bohanzhuang.github.io" target="_blank" rel="noopener">Prof. Bohan Zhuang</a>.</p></li>
@@ -201,7 +202,7 @@
         <h3 class="pub-title">BIFE: Better Interaction, Fewer Errors for Minute-Long Video Generation</h3>
         <p class="pub-authors">Zeyu Zhang*, <span class="me">Jinyuan Mao*</span>, Shuning Chang, Yuanyu He, Yizeng Han, Jiasheng Tang, Fan Wang, <a href="https://bohanzhuang.github.io" target="_blank" rel="noopener">Bohan Zhuang</a></p>
         <p class="pub-where"><em>SIGGRAPH Asia 2026, Technical Communications</em></p>
-        <p class="pub-tldr">A semantic sparse KV cache retrieves the long-range context that minute-long generation needs, cutting error accumulation and improving VDE-Subject by <strong>22.2%</strong>.</p>
+        <p class="pub-tldr">A semantic sparse KV cache retrieves the long-range context that minute-long generation needs, cutting error accumulation.</p>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2511.22973" target="_blank" rel="noopener">arXiv</a>
           <a href="https://arxiv.org/pdf/2511.22973" target="_blank" rel="noopener">PDF</a>
@@ -241,7 +242,6 @@
         <p class="tl-sub">Pixel-space diffusion and its frequency structure · Advised by Prof. Sheng Li</p>
         <ul>
           <li>Proposed <strong>High-Resolution Guidance</strong>, which runs low frequencies on a cheap low-resolution model and recomputes guidance only at anchor steps. It needs <strong>2.2×</strong> less sampling compute for 512 px text-to-image generation with no quality loss.</li>
-          <li>Explored pixel-space MoE, outperforming dense and MoE baselines in ImageNet FID with fewer parameters.</li>
         </ul>
       </li>
 
@@ -264,7 +264,7 @@
         </div>
         <p class="tl-sub">Efficient video generation &amp; world models · Advised by <a href="https://bohanzhuang.github.io" target="_blank" rel="noopener">Prof. Bohan Zhuang</a></p>
         <ul>
-          <li><strong>BIFE</strong>: co-designed a semantic sparse KV cache that retrieves relevant history instead of keeping a sliding window, preserving long-range interactions in minute-long video generation. Improved VDE-Subject by <strong>22.2%</strong> and VDE-Clarity by <strong>19.4%</strong>.</li>
+          <li><strong>BIFE</strong>: co-designed a semantic sparse KV cache that retrieves relevant history instead of keeping a sliding window, preserving long-range interactions in minute-long video generation.</li>
           <li><strong>WorldAttention</strong>: found that attention heads in video diffusion transformers have highly heterogeneous sparsity, and designed <em>Hybrid Sparse Attention</em>, pairing a linear global branch with head-adaptive block-sparse attention. Implemented it end to end for a <strong>2.21×</strong> inference speedup at matched quality.</li>
         </ul>
       </li>
@@ -371,7 +371,7 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <span>© <span id="year">2026</span> Jinyuan Mao</span>
-    <span>Last updated October 2026</span>
+    <span>Last updated December 2026</span>
   </div>
 </footer>
 
